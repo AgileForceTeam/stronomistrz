@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stronomistrz"
+  short_description: "Projektuj w HTML i przekazuj wzorzec do wdrożenia"
+  default_prompt: "Użyj $stronomistrz, aby przygotować niezależny prototyp strony w HTML."
